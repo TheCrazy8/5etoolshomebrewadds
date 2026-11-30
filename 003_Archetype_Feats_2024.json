@@ -1,0 +1,557 @@
+{
+  "_meta": {
+    "sources": [
+      {
+        "json": "Spaghetti0ArchetypeFeats2024",
+        "abbreviation": "AF24",
+        "full": "Archetype Feats v1.0 (2024)",
+        "authors": [
+          "Spaghetti0 Homebrew"
+        ]
+      }
+    ],
+    "dateAdded": 1796053256,
+    "dateLastModified": 1796053256
+  },
+  "feat": [
+    {
+      "name": "Action Surge Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 2,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "str",
+              "dex"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Strength or Dexterity score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Action Surge",
+          "entries": [
+            "You gain one use of the Action Surge feature from the Fighter class. When you use the additional action to take the Attack action, you can only make one attack. Once you use Action Surge using this benefit, you can’t use it again until you finish a Short or Long Rest.",
+            "If you have two or more levels in Fighter, you do not regain this extra use when you finish a Short Rest, but you are not restricted in the number of attacks you can make with this action."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Divinity Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 2,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "int",
+              "wis",
+              "cha"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Channel Divinity",
+          "entries": [
+            "You gain the Channel Divinity feature from the Cleric class, gaining access to the Divine Spark and Turn Undead abilities. You have only one use of Channel Divinity that you can use to fuel these abilities, which you regain when you finish a Short or Long Rest. Your spellcasting ability for these effects is the ability increased by this feat, and you add that ability’s modifier to the Divine Spark roll instead of Wisdom (if applicable).",
+            "If you have two or more levels in Cleric, you instead simply increase your number of uses of Channel Divinity by 1."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Eldritch Adept (Revised)",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 2,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "The Spellcasting or Pact Magic Feature; can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "int",
+              "wis",
+              "cha"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Eldritch Invocation",
+          "entries": [
+            "You gain the Eldritch Invocation feature from the Warlock Class. You only learn one invocation of your choice from the list available to Warlocks at level 2, but your selection must have no other prerequisites. Your spellcasting ability for the Invocation is the ability increased by this feat. Whenever you gain a level, you can exchange your chosen Invocation with another eligible choice.",
+            "If you have two or more levels in Warlock, you instead simply increase your number of Eldritch Invocations by 1."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inspiration Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 2,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "dex",
+              "cha"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Dexterity or Charisma score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Instrument Proficiency",
+          "entries": [
+            "You gain proficiency with one musical instrument of your choice."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Bardic Inspiration",
+          "entries": [
+            "You gain a number of uses of the Bardic Inspiration feature from the Bard class equal to half your Proficiency Bonus (round up). Your Bardic Inspiration die is a d6, and you regain expended uses when you finish a Long Rest.",
+            "If you have any levels in Bard, you use your normal Bardic Inspiration die instead of a d6. These extra uses are not affected by the Font of Inspiration feature."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Martial Arts Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 2,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "dex",
+              "wis"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Dexterity or Wisdom score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Martial Arts",
+          "entries": [
+            "You can roll {@dice 1d4} in place of the normal damage of your Unarmed Strikes, and you can use your Dexterity in place of Strength for the attack and damage rolls of your Unarmed Strikes."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Focus",
+          "entries": [
+            "You have two Focus Points. You regain all expended Focus Points when you finish a Short or Long Rest. As a Bonus Action, you can spend one Focus Point to perform one of the below maneuvers.",
+            {
+              "type": "list",
+              "items": [
+                "You make two Unarmed Strikes.",
+                "You take the Disengage and Dodge actions.",
+                "You take the Dash and Disengage actions, and your jump distance is doubled for the turn."
+              ]
+            },
+            "If you have two or more levels in Monk, you instead simply increase your normal pool of Focus Points by 2."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Metamagic Adept (Revised)",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 2,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "The Spellcasting or Pact Magic Feature; can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "int",
+              "wis",
+              "cha"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Metamagic",
+          "entries": [
+            "You gain the Metamagic feature from the Sorcerer class. You learn two Metamagic options of your choice. Whenever you gain a level, you can replace one of these Metamagic options with another one."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Sorcery Points",
+          "entries": [
+            "You gain 2 Sorcery Points. You regain all spent points when you finish a Long Rest.",
+            "If you have two or more levels in Sorcerer, you instead simply increase your normal pool of Sorcery Points by 2."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oathbound Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 3,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "str",
+              "cha"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Strength or Charisma score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Divine Smite",
+          "entries": [
+            "You always have the {@spell Divine Smite|XPHB} spell prepared, and you can cast it without expending a spell slot. You regain the ability to do so when you finish a Long Rest. You can also cast it with any other spell slots you have. Intelligence, Wisdom or Charisma is your spellcasting ability for it (choose when you select this feat)."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Lay on Hands",
+          "entries": [
+            "As a Bonus action, you can touch a creature and restore a number of Hit Points to it equal to twice your Proficiency Bonus. You regain the ability to use this Bonus Action when you finish a Long Rest.",
+            "If you have any levels of Paladin, you instead increase your Hit Point pool for your Lay on Hands feature by twice your Proficiency Bonus."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rage Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 3,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "str",
+              "con"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Strength or Constitution score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Rage",
+          "entries": [
+            "You gain the Rage feature from the Barbarian class. When you use Rage using this feat, your Rage Damage bonus is +2, and the only way to extend your Rage is to take a Bonus Action to extend it until the end of your next turn. Furthermore, the Rage can only last for a maximum of 1 minute. Once you use Rage in this way, you can’t do so again until you finish a Long Rest.",
+            "If you have any levels in Barbarian, you instead simply increase your number of uses of Rage by 1."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ranging Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 3,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "dex",
+              "wis"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Dexterity or Wisdom score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Ranger Spellcasting",
+          "entries": [
+            "You always have the {@spell Hunter's Mark|XPHB|Hunter’s Mark} spell prepared, as well as one other level 1 spell on the Ranger spell list of your choice. Whenever you finish a Long Rest, you can exchange your spell choice for another level 1 Ranger spell. You can cast each spell once without expending a spell slot, and regain the ability to do so when you finish a Long Rest. You can also cast them with any other spell slots you have. Intelligence, Wisdom or Charisma is your spellcasting ability for this feat’s spells (choose when you select this feat)."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Proficiency",
+          "entries": [
+            "Choose one of the following skills: Animal Handling, Athletics, Investigation, Nature, Perception, Stealth or Survival. You gain proficiency with the chosen skill. If you already have proficiency, you gain Expertise instead."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sneak Attack Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 3,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "dex",
+              "int"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Dexterity or Intelligence score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Sneak Attack",
+          "entries": [
+            "You gain the Sneak Attack feature from the Rogue class. Your number of Sneak Attack dice is equal to half your Proficiency Bonus (round down).",
+            "If you have any levels in Rogue, these dice are added to your normal Sneak Attack dice."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Spellbook Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 3,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "int",
+              "wis",
+              "cha"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Spellbook",
+          "entries": [
+            "You gain a special spellbook, in which you can store Wizard spells with the Ritual tag. You start with two such spells of your choice in the book, which can be of level 1 or 2. The spellbook can be replaced or expanded upon in the same way that Wizards can, described in the ‘Expanding and Replacing a Spellbook’ sidebar in the Wizard class. You can only cast spells in this spellbook as a Ritual, and your spellcasting ability for them is the ability increased by this feat.",
+            "If you have any levels in Wizard, you instead add two level 1-2 Wizard spells with the Ritual tag to your spellbook for free. Furthermore, you gain the ability to copy non-Wizard spells into your spellbook. The spells must have the Ritual tag, and must be of a level you can prepare as a Wizard. Such spells count as Wizard spells for you, but you can only cast them as a Ritual.",
+            "If you later gain your first level in Wizard, you copy the spells you learned through this feat into your main spellbook for free."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wild Shape Adept",
+      "source": "Spaghetti0ArchetypeFeats2024",
+      "page": 3,
+      "prerequisite": [
+        {
+          "level": 4,
+          "other": "Can't have another Archetype Feat"
+        }
+      ],
+      "ability": [
+        {
+          "choose": {
+            "from": [
+              "int",
+              "wis"
+            ],
+            "amount": 1
+          },
+          "hidden": true
+        }
+      ],
+      "entries": [
+        "{@i Archetype Feat}",
+        {
+          "type": "entries",
+          "name": "Ability Score Increase",
+          "entries": [
+            "Increase your Intelligence or Wisdom score by 1, to a maximum of 20."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Wild Shape",
+          "entries": [
+            "You gain the Wild Shape feature from the Druid class, and you know two of the forms that are available to Druids at level 2. You only have one use for the feature, which you regain when you finish a Short or Long Rest. When you transform, the number of Temporary Hit Points you gain is equal to your Proficiency Bonus instead of your Druid level, and you can stay transformed for 1 hour, instead of Wild Shape’s normal duration.",
+            "If you have two or more levels in Druid, you instead simply increase your number of Wild Shape uses by 1, and your number of known forms by 2."
+          ]
+        }
+      ]
+    }
+  ]
+}

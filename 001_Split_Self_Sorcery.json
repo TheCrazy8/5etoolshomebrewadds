@@ -1,0 +1,271 @@
+{
+  "_meta": {
+    "sources": [
+      {
+        "json": "SplitSelfSorcery",
+        "abbreviation": "SSS",
+        "full": "Split Self Sorcery",
+        "url": "https://homebrewery.naturalcrit.com/share/_wsCoDJ3AYn2"
+      }
+    ],
+    "dateAdded": 1796053256,
+    "dateLastModified": 1796053256
+  },
+  "subclass": [
+    {
+      "name": "Split Self Sorcery",
+      "shortName": "Split Self",
+      "source": "SplitSelfSorcery",
+      "className": "Sorcerer",
+      "classSource": "XPHB",
+      "edition": "one",
+      "subclassFeatures": [
+        "Divided Soul|Sorcerer|XPHB|Split Self|SplitSelfSorcery|3",
+        "Innate Connection|Sorcerer|XPHB|Split Self|SplitSelfSorcery|6",
+        "Specialized Copies|Sorcerer|XPHB|Split Self|SplitSelfSorcery|14",
+        "Dimensional Selves|Sorcerer|XPHB|Split Self|SplitSelfSorcery|18"
+      ]
+    }
+  ],
+  "subclassFeature": [
+    {
+      "name": "Divided Soul",
+      "source": "SplitSelfSorcery",
+      "className": "Sorcerer",
+      "classSource": "XPHB",
+      "subclassShortName": "Split Self",
+      "subclassSource": "SplitSelfSorcery",
+      "level": 3,
+      "entries": [
+        "As a Bonus Action, you can manifest an alternate version of you from your willpower. The Alter appears in a space within 30 feet of you that you can see. You may also use a Bonus Action to dismiss it.",
+        "Your Alter shares your hitpoints. If it has to make a saving throw, it uses your saving throw bonus for the roll. It is the same size as you, and it occupies its space. On your turn, you can mentally command the Alter to move up to 30 feet in any direction (no action required). If your Alter is ever more than 30 feet from you at the end of your turn, it disappears.",
+        "As a Magic Action, you can command the Alter to make a Spirit Strike attack against a creature within reach of your Alter, or to use one of its other actions.",
+        "If an action has an effect with a duration, it can only affect a target once. For example, you cannot Boost or Break a target who is already under the effects of Boost or Break.",
+        "When you summon your Alter, you can choose one of the following archetypes for it.",
+        {
+          "type": "entries",
+          "name": "Warrior",
+          "entries": [
+            "{@b AC:} 14 + Charisma modifier",
+            {
+              "type": "entries",
+              "name": "Spirit Strike",
+              "entries": [
+                "{@i Melee Attack Roll:} bonus equal to Spell Attack Modifier, reach 10 ft. {@i Hit:} {@dice 1d10} + Charisma modifier Bludgeoning, Piercing, or Slashing damage."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Guard",
+              "entries": [
+                "Spend 2 Sorcery Points to reduce all incoming damage by your {@dice 1d10} until the start of your next turn."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Shield",
+              "entries": [
+                "Spend 2 Sorcery Points to grant Half Cover to all creatures within 10 feet, including itself, until the start of your next turn."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Mage",
+          "entries": [
+            "{@b AC:} 11 + Charisma modifier",
+            {
+              "type": "entries",
+              "name": "Spirit Strike",
+              "entries": [
+                "{@i Ranged Attack Roll:} bonus equal to Spell Attack Modifier, range 30 ft. {@i Hit:} {@dice 1d6} + Charisma modifier Fire, Cold, or Lightning damage."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Blast",
+              "entries": [
+                "Spend 2 Sorcery Points to create a burst. Choose a point within 30 feet. All creatures in a 10 foot radius must make a Dexterity saving throw or take {@dice 2d6} + Charisma Fire, Cold, or Lightning damage."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Boost",
+              "entries": [
+                "Spend 2 Sorcery Points choose a friendly creature. For 1 minute, that creature can add {@dice 1d6} to any damage roll until the end of your next turn."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Priest",
+          "entries": [
+            "{@b AC:} 13 + Charisma modifier",
+            {
+              "type": "entries",
+              "name": "Spirit Strike",
+              "entries": [
+                "{@i Ranged Attack Roll:} bonus equal to Spell Attack Modifier, range 20 ft. {@i Hit:} {@dice 1d8} + Charisma modifier Radiant or Necrotic damage."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Heal",
+              "entries": [
+                "Spend 2 Sorcery Points to restore {@dice 2d8} + Charisma modifier hit points to a creature within 20 feet."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Cleanse",
+              "entries": [
+                "Spend 2 Sorcery Points to remove a Condition from a creature within 20 feet."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Thief",
+          "entries": [
+            "{@b AC:} 12 + Charisma modifier",
+            {
+              "type": "entries",
+              "name": "Spirit Strike",
+              "entries": [
+                "{@i Melee Attack Roll:} bonus equal to Spell Attack Modifier, reach 5 ft. {@i Hit:} {@dice 2d6} + Charisma modifier Poison damage."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Break",
+              "entries": [
+                "Spend 2 Sorcery Points to target one creature within 5 feet. The target must succeed on a Constitution saving throw or take {@dice 3d6} Poison damage and have the Restrained or Poisoned condition for 1 minute."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Scar",
+              "entries": [
+                "Spend 2 Sorcery Points to target one creature within 5 feet. The target must succeed on a Wisdom saving throw or take {@dice 3d6} Psychic damage and have the Charmed or Frightened condition for 1 minute."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Innate Connection",
+      "source": "SplitSelfSorcery",
+      "className": "Sorcerer",
+      "classSource": "XPHB",
+      "subclassShortName": "Split Self",
+      "subclassSource": "SplitSelfSorcery",
+      "level": 6,
+      "header": 2,
+      "entries": [
+        "You can now command one Alter to take the Spirit Strike action as a Bonus Action.",
+        "Additionally, when you use Innate Sorcery, you and your Alter can evolve, gaining the benefits below while your Innate Sorcery is active:",
+        {
+          "type": "entries",
+          "name": "Dimensional Shield",
+          "entries": [
+            "You gain a number of temporary hitpoints equal to your Sorcerer level."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "One Man Army",
+          "entries": [
+            "You can have two Alters summoned when you use Innate Sorcery. This increases at Sorcerer levels 14 (three Alters) and 18 (four Alters)."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Coordinated Strike",
+          "entries": [
+            "When you take a Magic Action to command your Alters to take the Spirit Strike option, all of your Alters can take that action, targeting a creature of your choice within its reach."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Negate",
+          "entries": [
+            "When multiple Alters are subject to a single damage instance, you only take that damage once. This does not work when you and an Alter are subject to the same damage instance."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Specialized Copies",
+      "source": "SplitSelfSorcery",
+      "className": "Sorcerer",
+      "classSource": "XPHB",
+      "subclassShortName": "Split Self",
+      "subclassSource": "SplitSelfSorcery",
+      "level": 14,
+      "header": 2,
+      "entries": [
+        "Your Alters grow stronger. You gain the following benefits:",
+        {
+          "type": "entries",
+          "name": "Dimensional Shift",
+          "entries": [
+            "As an action, you can switch places with one of your Alters, or swap the position of two Alters."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Improved Alters",
+          "entries": [
+            "While your Innate Sorcery is active, you can spend an additional Sorcery Point to roll twice as many dice when an Alter uses one of its actions. If used on Spirit Strike, affects all Alters."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Warrior Strike",
+          "entries": [
+            "When your Warrior Alters uses its Spirit Strike, it has a +1 to its attack and damage roll. This increases to +2 at Sorcerer level 18."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Mage Strike",
+          "entries": [
+            "When your Mage Alters hit with its Spirit Strike, you can reduce that creature's speed by 10 feet, reduce its AC by 1, or deal half damage to an additional creature within 5 feet. The effects last until the start of your next turn."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Priest Strike",
+          "entries": [
+            "When your Priest Alters hit with its Spirit Strike, you can grant temporary hit points equal to half the damage dealt to one creature of your choice within 20 feet of the Alter. The temporary hit points remain until the start of your next turn."
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Thief Strike",
+          "entries": [
+            "When your Thief Alters hit with its Spirit Strike, it can push the creature 10 feet or make the creature unable to make reactions until the start of your next turn."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dimensional Selves",
+      "source": "SplitSelfSorcery",
+      "className": "Sorcerer",
+      "classSource": "XPHB",
+      "subclassShortName": "Split Self",
+      "subclassSource": "SplitSelfSorcery",
+      "level": 18,
+      "header": 2,
+      "entries": [
+        "You can now have two Alters out while your Innate Sorcery is inactive, instead of one.",
+        "Additionally, when you use your Bonus Action to command one Alter to take the Spirit Strike option, you can command a second one."
+      ]
+    }
+  ]
+}
